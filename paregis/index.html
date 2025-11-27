@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Parégis Doceria • Delivery e E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="menu-icon" onclick="toggleUserMenu()">
+    <div></div>
+    <div></div>
+    <div></div>
+</div>
+
+<div id="user-menu" class="user-menu">
+    <a href="#" onclick="login()">Entrar</a>
+    <a href="#" onclick="logout()">Sair</a>
+</div>
+
+        <img src="Captura_de_tela_2025-11-12_112551-removebg-preview.png" alt="">
+        <h1 class="logo">Parégis Doceria</h1>
+        <nav>
+            <a href="#produtos">Produtos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+            <button class="cart-btn" onclick="toggleCart()">🛒 <span id="cart-count"></span></button>
+        </nav>
+    </header>
+
+    <section class="hero" >
+        <h2>Os doces mais saborosos da cidade</h2>
+        <p>Delivery rápido • Feitos com ingredientes naturais</p>
+        <a href="#produtos"
+        data-aos="zoom-out-up" class="btn-hover-anim">Ver Cardápio</a> 
+    <div class="slider-bg">
+        <div class="slide-track">
+            <img src="https://kitfestabh.com.br/wp-content/uploads/2023/12/docinhos-gourmet-mais-vendidos10-1-1024x576.webp" alt="">
+            <img src="https://recantoinspiracao.com.br/wp-content/uploads/2019/06/Doces-para-casamento-sabores-mais-pedidos-quantidade-e-dicas-Recanto-Inspira%C3%A7%C3%A3o-Eventos.jpg" alt="">
+            <img src="https://lejour.com.br/wp-content/uploads/2021/08/docinhos-de-casamento-atelier-claudia-ribeiro.jpg" alt="">
+            <img src="https://cdn0.casamentos.com.br/vendor/4582/3_2/960/jpg/dygy93961_13_164582-164449690393888.jpeg" alt="">
+            <img src="https://cdn0.casamentos.com.br/vendor/2072/3_2/960/jpg/imagem-do-whatsapp-de-2024-11-10-as-18-43-17-7f96d872_13_442072-173127560572618.jpeg" alt="">
+            <img src="https://www.constancezahn.com/wp-content/uploads/2011/02/01-carrossel-guia-de-fornecedores-constance-zahn-fleur-de-sucre-doces-para-casamento.jpg" alt="">
+            <!-- duplicar para loop infinito -->
+           <img src="https://kitfestabh.com.br/wp-content/uploads/2023/12/docinhos-gourmet-mais-vendidos10-1-1024x576.webp" alt="">
+            <img src="https://recantoinspiracao.com.br/wp-content/uploads/2019/06/Doces-para-casamento-sabores-mais-pedidos-quantidade-e-dicas-Recanto-Inspira%C3%A7%C3%A3o-Eventos.jpg" alt="">
+            <img src="https://lejour.com.br/wp-content/uploads/2021/08/docinhos-de-casamento-atelier-claudia-ribeiro.jpg" alt="">
+            <img src="https://cdn0.casamentos.com.br/vendor/4582/3_2/960/jpg/dygy93961_13_164582-164449690393888.jpeg" alt="">
+            <img src="https://cdn0.casamentos.com.br/vendor/2072/3_2/960/jpg/imagem-do-whatsapp-de-2024-11-10-as-18-43-17-7f96d872_13_442072-173127560572618.jpeg" alt="">
+            <img src="https://www.constancezahn.com/wp-content/uploads/2011/02/01-carrossel-guia-de-fornecedores-constance-zahn-fleur-de-sucre-doces-para-casamento.jpg" alt="">
+        </div>
+    </div>
+</section>
+
+
+    </section>
+
+    <section id="produtos" class="produtos">
+        <h2>Cardápio</h2>
+
+        <div class="grid" data-aos="fade-left">
+            <div class="produto">
+                <img src="images (1).jpg" alt="Cupcake">
+                <h3>Cupcake Premium</h3>
+                <p>R$ 12,00</p>
+                <button onclick="addToCart('Cupcake Premium', 12)" >Adicionar</button>
+            </div>
+
+            <div class="produto">
+                <img src="images.jpg" alt="Bolo">
+                <h3>Bolo Red Velvet</h3>
+                <p>R$ 89,00</p>
+                <button onclick="addToCart('Bolo Red Velvet', 89)" >Adicionar</button>
+            </div>
+
+            <div class="produto">
+                <img src="Caixa-12-brigadeiros.webp" alt="Brigadeiros">
+                <h3>Caixa Gourmet 12 Brigadeiros</h3>
+                <p>R$ 35,00</p>
+                <button onclick="addToCart('Caixa 12 Brigadeiros', 35)" >Adicionar</button>
+            </div>
+
+            <div class="produto">
+                <img src="download.jpg" alt="Macarons">
+                <h3>Macarons Franceses</h3>
+                <p>R$ 49,00</p>
+                <button onclick="addToCart('Macarons Franceses', 49)" >Adicionar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <h2>Sobre a Parégis</h2>
+        <p>
+            A Parégis é uma doceria artesanal especializada em doces premium,
+            criando experiências únicas com sabores elegantes e ingredientes de qualidade.
+        </p>
+    </section>
+
+    <section id="contato" class="contato">
+        <h2>Contato & Delivery</h2>
+        <p>Faça seu pedido pelo WhatsApp:</p>
+        <a href="https://wa.me/5500000000000" class="btn">📲 Pedir no WhatsApp</a>
+    </section>
+
+    <!-- Carrinho -->
+    <div id="cart" class="cart">
+        <h3>Seu Carrinho</h3>
+        <ul id="cart-items"></ul>
+        <p class="total">Total: R$ <span id="cart-total">0</span></p>
+        <a id="checkout-btn" class="btn">Finalizar pedido</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+         AOS.init();
+    </script>
+</body>
+</html>

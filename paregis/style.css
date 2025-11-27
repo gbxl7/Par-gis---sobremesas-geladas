@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff7fa;
+    color: #333;
+}
+
+/* Ícone das três barrinhas */
+.menu-icon {
+    width: 28px;
+    height: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 22px;
+    z-index: 1000;
+    margin-right: 30px;
+}
+
+.menu-icon div {
+    width: 100%;
+    height: 4px;
+    background: white;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Menu flutuante */
+.user-menu {
+    position: absolute;
+    right: 20px;
+    top: 65px;
+    background: white;
+    border-radius: 8px;
+    width: 130px;
+    padding: 10px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    display: none;
+    flex-direction: column;
+    text-align: right;
+    z-index: 999;
+}
+
+.user-menu a {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.user-menu a:hover {
+    background: #ffe4f0;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #7fc1ff;
+    color: white;
+    top: 0;
+}
+
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 120px 20px;
+    color: #333;
+    overflow: hidden;
+    background: #daecff; 
+}
+
+.btn-hover-anim {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #2ba7ff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+    margin-top: 30px;
+}
+
+.btn-hover-anim:hover {
+    transform: translateY(5px);
+}
+
+.slider-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+    opacity: 0.25; 
+    margin-top: 100px;
+}
+
+.slide-track {
+    display: flex;
+    width: calc(250px * 12);
+    animation: scroll 35s linear infinite;
+}
+
+.slide-track img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 10px;
+    filter: blur(1px);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+}
+
+.hero h2 {
+    font-size: 46px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    margin-right: 680px;
+}
+
+nav a {
+    margin-right: 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 6px;
+}
+
+.cart-btn {
+    background: rgba(255, 255, 255, 0);
+    color: #2ba7ff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin-left: 6px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #2ba7ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.btn:hover{
+    opacity: 0.2;
+    transform: translateY(0.4);
+}
+
+.produtos {
+    padding: 40px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.produto {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.sobre, .contato {
+    padding: 40px;
+    text-align: center;
+}
+
+.cart {
+    position: fixed;
+    right: -400px;
+    top: 0;
+    width: 300px;
+    height: 100%;
+    background: white;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.cart.open {
+    right: 0;
+}
+
+.total {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+header img{
+    width: 50px;
+    height: 50px;
+}
